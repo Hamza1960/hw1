@@ -1,0 +1,19 @@
+//
+//  ViewController.swift
+//  hw11
+//
+//  Created by Hamza  on 1/11/26.
+//
+
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+
+
+}
+
